@@ -1,0 +1,30 @@
+{
+  "name": "worker-threads-cpu-task",
+  "version": "1.0.0",
+  "description": "Node.js TypeScript application with worker threads for CPU-intensive tasks",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/m4sudheer/TestRepo.git"
+  },
+  "keywords": ["worker-threads", "typescript", "cpu-intensive", "tsx"],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/m4sudheer/TestRepo/issues"
+  },
+  "homepage": "https://github.com/m4sudheer/TestRepo#readme",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.0"
+  }
+}
