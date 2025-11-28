@@ -1,6 +1,7 @@
 import { Worker } from "worker_threads";
 import path from "path";
 import { fileURLToPath } from "url";
+import { insertTask } from './db.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -83,6 +84,12 @@ async function main(): Promise<void> {
       console.log(
         `⏱️  Execution time: ${fibResult.executionTime?.toFixed(2)} ms\n`
       );
+      // Persist to local DB
+      try {
+        await insertTask('fibonacci', { n: 40 }, fibResult.result, fibResult.executionTime);
+      } catch (err) {
+        console.warn('Failed to persist fibonacci result:', err);
+      }
     }
 
     // Task 2: Count primes
@@ -96,6 +103,11 @@ async function main(): Promise<void> {
       console.log(
         `⏱️  Execution time: ${primeResult.executionTime?.toFixed(2)} ms\n`
       );
+      try {
+        await insertTask('primes', { upTo: 50000 }, primeResult.result, primeResult.executionTime);
+      } catch (err) {
+        console.warn('Failed to persist primes result:', err);
+      }
     }
 
     // Task 3: Complex calculation
@@ -109,6 +121,11 @@ async function main(): Promise<void> {
       console.log(
         `⏱️  Execution time: ${complexResult.executionTime?.toFixed(2)} ms\n`
       );
+      try {
+        await insertTask('complex', { iterations: 1000000 }, complexResult.result, complexResult.executionTime);
+      } catch (err) {
+        console.warn('Failed to persist complex result:', err);
+      }
     }
 
     // Task 4: Run multiple tasks in parallel
@@ -125,15 +142,21 @@ async function main(): Promise<void> {
     ]);
     const totalTime = performance.now() - startTime;
 
-    parallelResults.forEach((result, index) => {
+    for (let index = 0; index < parallelResults.length; index++) {
+      const result = parallelResults[index];
       if (result.error) {
         console.error(`  ❌ Task ${index + 1} Error: ${result.error}`);
       } else {
         console.log(
           `  ✅ Task ${index + 1}: Result = ${result.result}, Time = ${result.executionTime?.toFixed(2)} ms`
         );
+        try {
+          await insertTask('fibonacci', { n: 35 }, result.result, result.executionTime);
+        } catch (err) {
+          console.warn('Failed to persist parallel fibonacci result:', err);
+        }
       }
-    });
+    }
     console.log(`⏱️  Total time for 4 parallel tasks: ${totalTime.toFixed(2)} ms\n`);
 
     // Task 5: Matrix multiplication (very CPU heavy)
@@ -147,6 +170,11 @@ async function main(): Promise<void> {
       console.log(
         `⏱️  Execution time: ${matrixResult.executionTime?.toFixed(2)} ms\n`
       );
+      try {
+        await insertTask('matrix', { size: 250 }, matrixResult.result, matrixResult.executionTime);
+      } catch (err) {
+        console.warn('Failed to persist matrix result:', err);
+      }
     }
 
     // Task 6: Factorization (naive trial division)
@@ -160,6 +188,11 @@ async function main(): Promise<void> {
       console.log(
         `⏱️  Execution time: ${factorResult.executionTime?.toFixed(2)} ms\n`
       );
+      try {
+        await insertTask('factor', { n: 9999999967 }, factorResult.result, factorResult.executionTime);
+      } catch (err) {
+        console.warn('Failed to persist factor result:', err);
+      }
     }
 
     // Task 7: Mandelbrot set (compute-heavy)
@@ -177,6 +210,11 @@ async function main(): Promise<void> {
       console.log(
         `⏱️  Execution time: ${mandelResult.executionTime?.toFixed(2)} ms\n`
       );
+      try {
+        await insertTask('mandelbrot', { width: 800, height: 600, maxIter: 1000 }, mandelResult.result, mandelResult.executionTime);
+      } catch (err) {
+        console.warn('Failed to persist mandelbrot result:', err);
+      }
     }
 
     console.log("✨ All tasks completed successfully!");

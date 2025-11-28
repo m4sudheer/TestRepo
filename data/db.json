@@ -1,0 +1,212 @@
+{
+  "tasks": [
+    {
+      "id": 1764350329052,
+      "type": "mandelbrot",
+      "params": {
+        "width": 800,
+        "height": 600,
+        "maxIter": 1000
+      },
+      "result": 105822222,
+      "execution_time": 337.1825550000003,
+      "created_at": "2025-11-28T17:18:52.555Z"
+    },
+    {
+      "id": 1764350329051,
+      "type": "factor",
+      "params": {
+        "n": 9999999967
+      },
+      "result": [
+        9999999967
+      ],
+      "execution_time": 2.0669920000000275,
+      "created_at": "2025-11-28T17:18:52.110Z"
+    },
+    {
+      "id": 1764350329050,
+      "type": "matrix",
+      "params": {
+        "size": 250
+      },
+      "result": 3908686.0036363597,
+      "execution_time": 35.77517200000011,
+      "created_at": "2025-11-28T17:18:52.002Z"
+    },
+    {
+      "id": 1764350329049,
+      "type": "fibonacci",
+      "params": {
+        "n": 35
+      },
+      "result": 9227465,
+      "execution_time": 485.5393680000002,
+      "created_at": "2025-11-28T17:18:51.863Z"
+    },
+    {
+      "id": 1764350329048,
+      "type": "fibonacci",
+      "params": {
+        "n": 35
+      },
+      "result": 9227465,
+      "execution_time": 459.0684080000001,
+      "created_at": "2025-11-28T17:18:51.862Z"
+    },
+    {
+      "id": 1764350329047,
+      "type": "fibonacci",
+      "params": {
+        "n": 35
+      },
+      "result": 9227465,
+      "execution_time": 433.0319159999999,
+      "created_at": "2025-11-28T17:18:51.861Z"
+    },
+    {
+      "id": 1764350329046,
+      "type": "fibonacci",
+      "params": {
+        "n": 35
+      },
+      "result": 9227465,
+      "execution_time": 446.67222600000014,
+      "created_at": "2025-11-28T17:18:51.859Z"
+    },
+    {
+      "id": 1764350329045,
+      "type": "complex",
+      "params": {
+        "iterations": 1000000
+      },
+      "result": 42.814008984684534,
+      "execution_time": 33.727576999999656,
+      "created_at": "2025-11-28T17:18:50.994Z"
+    },
+    {
+      "id": 1764350329044,
+      "type": "primes",
+      "params": {
+        "upTo": 50000
+      },
+      "result": 5133,
+      "execution_time": 236.21812599999976,
+      "created_at": "2025-11-28T17:18:50.858Z"
+    },
+    {
+      "id": 1764350329043,
+      "type": "fibonacci",
+      "params": {
+        "n": 40
+      },
+      "result": 102334155,
+      "execution_time": 1279.9680079999998,
+      "created_at": "2025-11-28T17:18:50.475Z"
+    },
+    {
+      "id": 1764350079901,
+      "type": "mandelbrot",
+      "params": {
+        "width": 800,
+        "height": 600,
+        "maxIter": 1000
+      },
+      "result": 105822222,
+      "execution_time": 336.2914249999999,
+      "created_at": "2025-11-28T17:14:43.688Z"
+    },
+    {
+      "id": 1764350079900,
+      "type": "factor",
+      "params": {
+        "n": 9999999967
+      },
+      "result": [
+        9999999967
+      ],
+      "execution_time": 2.096636999999646,
+      "created_at": "2025-11-28T17:14:43.246Z"
+    },
+    {
+      "id": 1764350079899,
+      "type": "matrix",
+      "params": {
+        "size": 250
+      },
+      "result": 3893869.6178468773,
+      "execution_time": 34.8629219999998,
+      "created_at": "2025-11-28T17:14:43.143Z"
+    },
+    {
+      "id": 1764350079898,
+      "type": "fibonacci",
+      "params": {
+        "n": 35
+      },
+      "result": 9227465,
+      "execution_time": 443.3264899999999,
+      "created_at": "2025-11-28T17:14:43.004Z"
+    },
+    {
+      "id": 1764350079897,
+      "type": "fibonacci",
+      "params": {
+        "n": 35
+      },
+      "result": 9227465,
+      "execution_time": 515.1902990000003,
+      "created_at": "2025-11-28T17:14:43.003Z"
+    },
+    {
+      "id": 1764350079896,
+      "type": "fibonacci",
+      "params": {
+        "n": 35
+      },
+      "result": 9227465,
+      "execution_time": 519.306889,
+      "created_at": "2025-11-28T17:14:43.002Z"
+    },
+    {
+      "id": 1764350079895,
+      "type": "fibonacci",
+      "params": {
+        "n": 35
+      },
+      "result": 9227465,
+      "execution_time": 516.1358899999996,
+      "created_at": "2025-11-28T17:14:43.000Z"
+    },
+    {
+      "id": 1764350079894,
+      "type": "complex",
+      "params": {
+        "iterations": 1000000
+      },
+      "result": 42.814008984684534,
+      "execution_time": 32.0304329999999,
+      "created_at": "2025-11-28T17:14:42.118Z"
+    },
+    {
+      "id": 1764350079893,
+      "type": "primes",
+      "params": {
+        "upTo": 50000
+      },
+      "result": 5133,
+      "execution_time": 255.94372899999962,
+      "created_at": "2025-11-28T17:14:41.983Z"
+    },
+    {
+      "id": 1764350079892,
+      "type": "fibonacci",
+      "params": {
+        "n": 40
+      },
+      "result": 102334155,
+      "execution_time": 1521.939165,
+      "created_at": "2025-11-28T17:14:41.529Z"
+    }
+  ]
+}
